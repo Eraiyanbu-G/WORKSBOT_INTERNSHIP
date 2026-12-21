@@ -7,8 +7,6 @@ with open("sample.txt", "r+") as file:
     final=file.read()
     print(final)
 
-file.close()
-
 with open("student.txt", "w") as file:
     file.write("Python Full Stack Developer")
 
