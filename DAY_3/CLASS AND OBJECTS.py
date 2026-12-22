@@ -91,3 +91,64 @@ result.add()
 result.sub()
 result.mul()
 result.div()
+
+
+class Car:
+    Brand="AUDI"
+    Model="X4"
+    Year=2018
+    def display(self):
+        print(self.Brand)
+        print(self.Model)
+        print(self.Year)
+
+bmw=Car()
+benz=Car()
+
+bmw.Brand="BMW"
+bmw.Model="M6"
+bmw.Year=2021
+bmw.display()
+benz.display()
+
+
+
+class Bank:
+    name = "IOB"
+    branch = "salem south"
+    location = "salem"
+    def display(self):
+        print(self.name)
+        print(self.branch)
+        print(self.location)
+
+ind=Bank()
+uoi=Bank()
+und=Bank()
+
+ind.name="IND"
+ind.branch="SOUTH"
+ind.location="SALEM"
+
+und.name="UND"
+und.branch="NORTH"
+und.location="SALEM"
+und.display()
+
+
+
+class mobile:
+    def __init__(self, name, brand, price):
+        self.name=name
+        self.model=brand
+        self.price=price
+
+    def display(self):
+        print(self.name)
+        print(self.model)
+        print(self.price)
+
+iq=mobile("IQ","5 PRO",70000)
+moto=mobile("MOTO","G54",15000)
+iq.display()
+moto.display()
