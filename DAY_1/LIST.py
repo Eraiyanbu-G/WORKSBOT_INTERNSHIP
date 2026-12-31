@@ -35,3 +35,99 @@ print(f"Sorted Marks: {l1}")
 
 unique_marks = list(set(l1))
 print(f"Unique Marks: {unique_marks}")
+
+# Analyse student marks using a list
+marks = [85, 45, 32, 90, 67, 25, 78, 95]
+
+total = sum(marks)
+average = total / len(marks)
+highest = max(marks)
+lowest = min(marks)
+
+passed = 0
+failed = 0
+
+for mark in marks:
+    if mark >= 35:
+        passed += 1
+    else:
+        failed += 1
+
+print("Total:", total)
+print("Average:", average)
+print("Highest:", highest)
+print("Lowest:", lowest)
+print("Passed:", passed)
+print("Failed:", failed)
+print("Sorted Marks:", sorted(marks, reverse=True))
+
+
+# Analyse student marks using a list
+marks = [85, 45, 32, 90, 67, 25, 78, 95]
+
+passed = 0
+failed = 0
+
+for mark in marks:
+    if mark >= 35:
+        passed += 1
+    else:
+        failed += 1
+
+print("Total:", sum(marks))
+print("Average:", sum(marks) / len(marks))
+print("Highest:", max(marks))
+print("Lowest:", min(marks))
+print("Passed:", passed)
+print("Failed:", failed)
+
+
+# Manage shopping cart items using list operations
+cart = ["Laptop", "Mouse", "Keyboard"]
+
+cart.append("Monitor")
+cart.insert(1, "Headphones")
+cart[0] = "Gaming Laptop"
+cart.remove("Mouse")
+cart.pop()
+
+print("Final Cart:", cart)
+print("Total Items:", len(cart))
+
+
+# Remove duplicates and find the second-largest number
+numbers = [85, 45, 90, 85, 67, 90, 95, 45]
+
+unique = []
+
+for num in numbers:
+    if num not in unique:
+        unique.append(num)
+
+unique.sort(reverse=True)
+
+print("Unique Numbers:", unique)
+print("Largest:", unique[0])
+print("Second Largest:", unique[1])
+
+
+# Separate even and odd numbers from a list
+numbers = [10, 15, 20, 25, 30, 35, 40, 45]
+
+even = []
+odd = []
+
+for num in numbers:
+    if num % 2 == 0:
+        even.append(num)
+    else:
+        odd.append(num)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+print("Even Count:", len(even))
+print("Odd Count:", len(odd))
+
+print("Even Sum:", sum(even))
+print("Odd Sum:", sum(odd))

@@ -47,3 +47,109 @@ for k, v in inventory.items():
 inventory.pop("Keyboard")
 
 print("Final Inventory:", inventory.items())
+
+
+# Manage product inventory using a nested dictionary
+inventory = {
+    "Laptop": {"price": 50000, "quantity": 5},
+    "Mouse": {"price": 500, "quantity": 20},
+    "Keyboard": {"price": 1000, "quantity": 10}
+}
+
+# Add a new product
+inventory["Monitor"] = {"price": 15000, "quantity": 4}
+
+# Update product quantity
+inventory["Laptop"]["quantity"] = 8
+
+# Remove a product
+inventory.pop("Mouse")
+
+# Calculate inventory value
+total = 0
+
+for product, details in inventory.items():
+    value = details["price"] * details["quantity"]
+    total += value
+
+    print(product, "Stock Value:", value)
+
+print("Total Inventory Value:", total)
+
+
+# Manage student marks using dictionary operations
+students = {
+    "Arun": 85,
+    "Anbu": 90,
+    "Priya": 75
+}
+
+students["Divya"] = 95
+students["Arun"] = 88
+students.pop("Priya")
+
+for name, marks in students.items():
+    print(name, marks)
+
+print("Student Names:", list(students.keys()))
+print("Student Marks:", list(students.values()))
+print("Total Students:", len(students))
+
+
+# Count character occurrences using a dictionary
+text = "programming"
+
+frequency = {}
+
+for char in text:
+    frequency[char] = frequency.get(char, 0) + 1
+
+for char, count in frequency.items():
+    print(char, count)
+
+
+# Analyse employee salaries using a dictionary
+employees = {
+    "Arun": 30000,
+    "Anbu": 45000,
+    "Priya": 35000,
+    "Divya": 50000
+}
+
+total = sum(employees.values())
+average = total / len(employees)
+
+highest = max(employees, key=employees.get)
+
+print("Total Salary:", total)
+print("Average Salary:", average)
+print("Highest Paid Employee:", highest)
+print("Highest Salary:", employees[highest])
+
+for name, salary in employees.items():
+    if salary > 35000:
+        print(name, salary)
+
+
+# Manage product inventory using a nested dictionary
+inventory = {
+    "Laptop": {"price": 50000, "quantity": 5},
+    "Mouse": {"price": 500, "quantity": 20},
+    "Keyboard": {"price": 1000, "quantity": 10}
+}
+
+inventory["Monitor"] = {"price": 15000, "quantity": 4}
+
+inventory["Laptop"]["quantity"] = 8
+
+inventory.pop("Mouse")
+
+total = 0
+
+for product, details in inventory.items():
+    value = details["price"] * details["quantity"]
+    total += value
+
+    print(product, "Stock Value:", value)
+
+print("Total Inventory Value:", total)
